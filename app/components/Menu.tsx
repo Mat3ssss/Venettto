@@ -80,9 +80,9 @@ const menuData: Record<string, MenuItem[]> = {
     { name: "BBQ Hot Wings", desc: "7 ks kuřecích křidýlek v křupavé krustě | BBQ dip", price: "219 / 289 Kč" },
   ],
   sides: [
-    { name: "Hranolky", desc: "", price: "59 Kč" },
-    { name: "Cibulové kroužky", desc: "", price: "69 Kč" },
-    { name: "Cheddarové uhlí (5 ks)", desc: "", price: "75 Kč" },
+    { name: "Hranolky", desc: "", price: "69 Kč" },
+    { name: "Cibulové kroužky (8 ks)", desc: "", price: "79 Kč" },
+    { name: "Cheddarové uhlí (5 ks)", desc: "", price: "85 Kč" },
   ],
   napoje: [
     { name: "Fanta", desc: "", price: "40 Kč", color: "#e65c00" },
